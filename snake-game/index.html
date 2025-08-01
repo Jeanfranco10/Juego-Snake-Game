@@ -1,0 +1,48 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐍 Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🐍 Snake Game</h1>
+        
+        <div class="game-info">
+            <div class="score">Puntuación: <span id="score">0</span></div>
+            <div class="high-score">Mejor: <span id="highScore">0</span></div>
+        </div>
+
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+        <div class="controls">
+            <button class="control-btn" id="upBtn">↑</button>
+            <button class="control-btn" id="leftBtn">←</button>
+            <button class="control-btn" id="downBtn">↓</button>
+            <button class="control-btn" id="rightBtn">→</button>
+        </div>
+
+        <div class="game-buttons">
+            <button class="game-btn" id="startBtn">🎮 Iniciar</button>
+            <button class="game-btn pause-btn" id="pauseBtn">⏸️ Pausar</button>
+            <button class="game-btn reset-btn" id="resetBtn">🔄 Reiniciar</button>
+        </div>
+
+        <div class="instructions">
+            <p>🎯 <strong>Objetivo:</strong> Come las manzanas rojas para crecer</p>
+            <p>⌨️ <strong>Controles:</strong> Flechas del teclado o botones</p>
+            <p>⚠️ <strong>Cuidado:</strong> No choques con las paredes o contigo mismo</p>
+        </div>
+
+        <div class="game-over" id="gameOver">
+            <h2>¡Game Over!</h2>
+            <p>Puntuación Final: <span id="finalScore">0</span></p>
+            <button class="game-btn" onclick="resetGame()">🔄 Jugar de Nuevo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
